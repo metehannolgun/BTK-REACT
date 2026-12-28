@@ -1,12 +1,23 @@
-# React + Vite
+# Course App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Routing practice project from a BTK Academy React course.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Home, courses and about pages
+- Nested routes for help, FAQ and contact
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting started
+
+```bash
+git clone https://github.com/metehannolgun/BTK-REACT.git
+cd BTK-REACT
+npm install
+npm run dev
+```
+
+---
+
+Built by [Metehan Olgun](https://github.com/metehannolgun)
